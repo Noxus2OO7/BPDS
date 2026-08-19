@@ -1,0 +1,1 @@
+const guayaba = document.getElementById("cuerpo")
